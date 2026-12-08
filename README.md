@@ -1,29 +1,20 @@
-# todo-vue
+# TODO — Lista de Tarefas em Vue.js
 
-This template should help get you started developing with Vue 3 in Vite.
+Lista de tarefas em Vue 3 + Vite: cadastrar tarefas, marcar como finalizada e filtrar por todas / pendentes / finalizadas. Exercício do curso de Front-End da EBAC.
 
-## Recommended IDE Setup
+## Tecnologias
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Vue 3 + Vite
+- Bootstrap 5 + Bootstrap Icons
 
-## Customize configuration
+## Como rodar
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
+npm run dev      # http://localhost:5173
+npm run build    # build de produção
 ```
 
-### Compile and Hot-Reload for Development
+## Deploy
 
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+Ainda sem deploy público — subir na Vercel (`vercel --prod` ou importar o repositório no painel da Vercel).
